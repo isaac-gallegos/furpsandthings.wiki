@@ -1,5 +1,7 @@
-**Use Cases-**
-   
+**Use Cases**
+
+***
+
 * Login
 * Make new shopping lists
 * Compare Prices
